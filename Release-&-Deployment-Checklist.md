@@ -5,12 +5,11 @@
 ### Code Check-in, Commits & Code Freeze
 - **Owners:** Leads  
 - **Links / Dates:**  
-  - [Release v0.2 Branch](https://github.com/COSS-India/ai4i-contribute/tree/release/v0.2)
+  - [Release v0.2 Branch](https://github.com/COSS-India/ai4i-contribute)
 
 ### Screening of Documents & Code
 - Remove unintended references (e.g., Bhashini / Adoptopers)  
 - **Owners:** Leads + Developers  
-- **Artefacts / Dates:** _(add as needed)_
 
 ### Enable Issues, Discussions & Wiki
 - **Owners:** Program Manager + Architect  
@@ -82,12 +81,12 @@
 
 ### Git Release Notes Updated
 - **Owners:** Lead + Architect  
-- **Git Link:** _(add)_
+- **Git Link:** https://github.com/COSS-India/ai4i-contribute/releases/tag/v1.1
 
 ### Git Wiki Updated
 - Features, architecture, APIs  
 - **Owners:** Lead  
-- **Git Link:** _(add)_
+- **Git Link:** https://github.com/COSS-India/ai4i-contribute/wiki
 
 ### Git README Updated
 - **Owners:** Lead  
@@ -161,15 +160,15 @@
 
 ### Demo / Walkthrough Video
 - **Owners:** Lead + QA Lead + BA  
-- **Video Link:** _(add)_
+- **Video Link:** https://github.com/COSS-India/ai4i-contribute/wiki/Demo-Videos
 
 ### Upload Demo Video to YouTube (Internal)
 - **Owners:** Program Manager  
-- **Video Link:** _(add)_
+- **Video Link:** https://github.com/COSS-India/ai4i-contribute/wiki/Demo-Videos
 
 ### Add Demo Link to Wiki / Release Notes
 - **Owners:** Lead  
-- **Link:** _(add)_
+- **Link:** https://github.com/COSS-India/ai4i-contribute/wiki/Demo-Videos
 
 ---
 
