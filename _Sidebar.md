@@ -1,4 +1,4 @@
-# Contribute Platform Wiki
+# AI4I - Contribute Platform Wiki
 
 - [[Home]]
 - [[System-Architecture]]
