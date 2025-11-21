@@ -177,16 +177,12 @@
 
 ### Client Demo
 - **Owners:** PM + Program Manager  
-- **Recording:** _(add link)_
 
 ### Capture Client Feedback
 - **Owners:** QA Lead  
-- **Notes:** _(add)_
 
 ### Client Confirmation
 - **Owners:** Program Manager  
-- **Notes:** _(add)_
 
 ### Release Email (Notes + Video + Support Contacts)
 - **Owners:** Program Manager  
-- **Email Copy:** _(add)_
