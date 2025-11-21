@@ -1,7 +1,5 @@
-# Home
 
-## Overview
-The Contribute Platform collects high-quality speech data across multiple Indian languages.
+The AI4I - Contribute Platform collects high-quality speech data across multiple Indian languages.
 
 Modules:
 - **BOLO** – Speech Recording & Validation
