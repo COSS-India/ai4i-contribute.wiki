@@ -123,23 +123,23 @@
 ### QA Testing
 
 #### QA Test Case Document
-- **Owners:** A  
+- **Owners:** QA Lead  
 - **Link:** https://docs.google.com/spreadsheets/d/1Gl7_OsoBk2pb7LrxFFdFAXAB8nx-FhaB/edit?gid=848910690#gid=848910690
 
 #### Functional Testing Completed
-- **Owners:** Lead  
+- **Owners:** QA Lead  
 - **Link:** https://docs.google.com/spreadsheets/d/1KcMktOH2hfnTzBt5TXqwIt7JL43N7O03/edit?gid=715440193#gid=715440193
 
 #### Regression Testing Completed
-- **Owners:** Lead  
+- **Owners:** QA Lead  
 - **Link:** https://docs.google.com/spreadsheets/d/1LUg69Ehxs98n63LpYesGVZkSCJDA-CfX/edit?gid=1108852424#gid=1108852424
 
 #### QA Testing Results
-- **Owners:** Lead  
+- **Owners:** QA Lead  
 - **Link:** https://docs.google.com/spreadsheets/d/1QK_Z81Aqb0Yw99vFi-FUxJWzZNtt39llcBladtYOfeE/edit?gid=91439659#gid=91439659
 
 #### QA Signoff
-- **Owners:** Lead  
+- **Owners:** QA Lead  
 - **Link:** https://docs.google.com/spreadsheets/d/1KcMktOH2hfnTzBt5TXqwIt7JL43N7O03/edit?gid=715440193#gid=715440193
 
 ---
