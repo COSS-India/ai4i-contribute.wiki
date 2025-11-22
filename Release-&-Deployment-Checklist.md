@@ -5,7 +5,7 @@
 ### Code Check-in, Commits & Code Freeze
 - **Owners:** Leads  
 - **Links / Dates:**  
-  - [Release v0.2 Branch](https://github.com/COSS-India/ai4i-contribute)
+  - [Master Branch](https://github.com/COSS-India/ai4i-contribute)
 
 ### Screening of Documents & Code
 - Remove unintended references (e.g., Bhashini / Adoptopers)  
