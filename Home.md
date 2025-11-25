@@ -13,6 +13,7 @@ It consists of three components:
 * **LIKHO** - Text Translation & Validation
 
 Note: Currently, the user experience flows reflect the branding of one of our adopters, Bhashini. Neutral branding support—allowing each adopter to apply their own brand is under development and will be released soon.
+
 ---
 
 ## **System Architecture**
