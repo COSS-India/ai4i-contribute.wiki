@@ -5,11 +5,12 @@
 
 ## **Overview**
 
-The **Contribute Platform** is designed to collect high-quality speech data across multiple Indian languages.
-It consists of two primary modules:
+The **AI4I - Contribute Platform** is designed to collect high-quality speech data across multiple Indian languages.
+It consists of three primary modules:
 
 * **BOLO** – Speech Recording & Validation
 * **SUNO** – Speech Transcription & Validation
+* **LIKHO** - Text Translation & Validation
 
 #### **Session Rules**
 
@@ -19,10 +20,10 @@ It consists of two primary modules:
 * Language–script rules are enforced strictly during transcription & validation.
 * The **backend is stateless** — all session management is handled by the mobile app.
 
-#### **User Workflow (Both Modules)**
+#### **User Workflow**
 
 1. Select module
-2. Select language
+2. Select language/s
 3. Receive a fixed batch (5 or 25 items)
 4. Submit, skip, or report
 5. Complete session after required submissions
@@ -35,9 +36,9 @@ The platform is composed of a **Flutter Mobile Application** and a **FastAPI Bac
 
 ### **Mobile Application**
 
-* Presents BOLO and SUNO workflows
+* Presents BOLO, SUNO and LIKHO workflows
 * Records audio (BOLO) and plays audio (SUNO)
-* Enforces script rules for transcription
+* Enforces script rules for transcription and translations
 * Manages skip/report flow
 * Tracks session progress (5/25 submissions)
 * Loads environment files (`.env.*`)
@@ -55,6 +56,8 @@ The platform is composed of a **Flutter Mobile Application** and a **FastAPI Bac
 
   * BOLO audio
   * SUNO transcription
+  * LIKHO translations
+  
 * Skip/report endpoints simply acknowledge
 * Storage directories hold uploaded audio/text
 * Performs minimal schema and script validation
@@ -76,6 +79,18 @@ The **BOLO module** is responsible for collecting speech recordings.
 6. **Skip/Report = replace item**
 7. Session completes after **5 valid submissions**
 
+### **Workflow (5-item Contribution)**
+
+1. Select **BOLO** and language
+2. Backend returns **25 prompts**
+3. User listens to the audio and compares to the given text
+4. If the audio matches the text, mark as correct
+5. If Audio does not match the text, the user selects "needs change" and records correct audio.
+6. Re-record / playback / retry allowed
+7. **Submit = counts**
+8. **Skip/Report = replace item**
+9. Session completes after **25 validations**
+
 ---
 
 ## **SUNO Module**
@@ -90,6 +105,25 @@ The **BOLO module** is responsible for collecting speech recordings.
 ### **Validation (25 items)**
 
 * Listen + review existing transcription
+* Mark **Correct** or **Needs Change**
+* Script rules strictly enforced
+* Skip/report supported
+* Complete after **25 submissions**
+
+---
+
+## **Likho Module**
+
+### **Translations (5 items)**
+
+* Read the text in the first chosen language
+* Type translation in the second language using the **correct script**
+* Skip/report supported
+* Complete after **5 submissions**
+
+### **Validation (25 items)**
+
+* Read + review existing translation
 * Mark **Correct** or **Needs Change**
 * Script rules strictly enforced
 * Skip/report supported
@@ -131,14 +165,18 @@ The **BOLO module** is responsible for collecting speech recordings.
 
 ### **Queue**
 
-* BOLO: **5 prompts**
+* BOLO Contributions: **5 prompts**
+* BOLO Validations: **5 items**
 * SUNO Transcription: **5 items**
 * SUNO Validation: **25 items**
+* LIKHO Translation: **5 items**
+* LIKHO Validation: **25 items**
 
 ### **Submission**
 
 * BOLO audio → stored in `uploads/audio`
 * SUNO transcription → stored in text directories
+* LIKHO translation → stored in text directories
 * Validation corrections → saved
 
 ### **Skip / Report**
@@ -175,11 +213,15 @@ The **BOLO module** is responsible for collecting speech recordings.
 
 ---
 
+## **Demo Videos**
+Demo Video for Bolo Feature: https://youtu.be/_0KqImO7GMs
+Demo Video for Suno Feature: https://youtu.be/a7CDnNdd8Lg
+
 ## **Glossary**
 
 | Term                  | Meaning                                             |
 | --------------------- | --------------------------------------------------- |
-| **Contribution**      | BOLO/SUNO submission session                        |
+| **Contribution**      | BOLO/SUNO/LIKHO submission session                  |
 | **Validation**        | Review or correction session                        |
 | **Prompt**            | BOLO text to be recorded                            |
 | **Audio Item**        | SUNO audio clip                                     |
