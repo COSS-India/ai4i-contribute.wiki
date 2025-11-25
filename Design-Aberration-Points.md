@@ -1,4 +1,4 @@
-Below are the Design observations pointed out during demos, same needs to be re-looked at by design team:
+Below are the Design observations pointed out during demos, same needs to be re-looked at by the design team:
 
 * "Check your setup" and "speak naturally screens" do not go well with for Likho.
 * "Agridaan" does not appear consistently in the header on all sections.
