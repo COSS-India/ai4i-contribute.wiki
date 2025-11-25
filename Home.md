@@ -150,7 +150,7 @@ The **BOLO Component** is responsible for collecting speech recordings.
 ### **Queue**
 
 * BOLO Contributions: **5 prompts**
-* BOLO Validations: **5 items**
+* BOLO Validations: **25 items**
 * SUNO Transcription: **5 items**
 * SUNO Validation: **25 items**
 * LIKHO Translation: **5 items**
