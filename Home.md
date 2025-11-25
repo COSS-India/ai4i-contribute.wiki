@@ -12,22 +12,6 @@ It consists of three components:
 * **SUNO** – Speech Transcription & Validation
 * **LIKHO** - Text Translation & Validation
 
-#### **Session Rules**
-
-* Contribution sessions require **5 successfully submitted items**.
-* Validation sessions require **25 successfully validated items**.
-* **Skips** and **Reports** never count toward completion.
-* Language–script rules are enforced strictly during transcription & validation.
-* The **backend is stateless** — all session management is handled by the mobile app.
-
-#### **User Workflow**
-
-1. Select module
-2. Select language/s
-3. Receive a fixed batch (5 or 25 items)
-4. Submit, skip, or report
-5. Complete session after required submissions
-
 ---
 
 ## **System Architecture**
@@ -36,8 +20,8 @@ The platform is composed of a **Flutter Mobile Application** and a **FastAPI Bac
 
 ### **Mobile Application**
 
-* Presents BOLO, SUNO and LIKHO workflows
-* Records audio (BOLO) and plays audio (SUNO)
+* Presents BOLO, SUNO and LIKHO components
+* Records audio (BOLO) and plays audio (SUNO), translates text (LIKHO)
 * Enforces script rules for transcription and translations
 * Manages skip/report flow
 * Tracks session progress (5/25 submissions)
@@ -65,9 +49,9 @@ The platform is composed of a **Flutter Mobile Application** and a **FastAPI Bac
 
 ---
 
-## **BOLO Module**
+## **BOLO Component**
 
-The **BOLO module** is responsible for collecting speech recordings.
+The **BOLO Component** is responsible for collecting speech recordings.
 
 ### **Workflow (5-item Contribution)**
 
@@ -79,7 +63,7 @@ The **BOLO module** is responsible for collecting speech recordings.
 6. **Skip/Report = replace item**
 7. Session completes after **5 valid submissions**
 
-### **Workflow (5-item Contribution)**
+### **Workflow (25-item Validation)**
 
 1. Select **BOLO** and language
 2. Backend returns **25 prompts**
@@ -93,7 +77,7 @@ The **BOLO module** is responsible for collecting speech recordings.
 
 ---
 
-## **SUNO Module**
+## **SUNO Component**
 
 ### **Transcription (5 items)**
 
@@ -112,7 +96,7 @@ The **BOLO module** is responsible for collecting speech recordings.
 
 ---
 
-## **Likho Module**
+## **Likho Component**
 
 ### **Translations (5 items)**
 
@@ -214,9 +198,9 @@ The **BOLO module** is responsible for collecting speech recordings.
 ---
 
 ## **Demo Videos**
-* Demo Video for Bolo Feature: https://youtu.be/_0KqImO7GMs
-* Demo Video for Suno Feature: https://youtu.be/a7CDnNdd8Lg
-* Demo Video for Likho Feature: https://youtu.be/90yEsMA6BOw
+* Demo Video for Bolo Component: https://youtu.be/_0KqImO7GMs
+* Demo Video for Suno Component: https://youtu.be/a7CDnNdd8Lg
+* Demo Video for Likho Component: https://youtu.be/90yEsMA6BOw
 
 ## **Glossary**
 
