@@ -18,7 +18,7 @@ Note: Currently, the user experience flows reflect the branding of one of our ad
 
 ## **System Architecture**
 
-The platform is composed of a **Flutter Mobile Application** and a **FastAPI Backend**.
+This DPG is composed of a **Flutter Mobile Application** and **Backend Specification**.
 
 ### **Mobile Application**
 
@@ -31,7 +31,7 @@ The platform is composed of a **Flutter Mobile Application** and a **FastAPI Bac
 * Handles OTP login & token storage
 * Sends all submission payloads to backend endpoints
 
-### **Backend (FastAPI)**
+### **Backend Specification**
 
 * Stateless – holds no session memory
 * Queue endpoints return:
