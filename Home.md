@@ -1,12 +1,12 @@
 
 
-# **AI4I – Contribute Platform**
+# **AI4I – Contribute**
 
 
 ## **Overview**
 
-The **AI4I - Contribute Platform** is designed to collect high-quality speech data across multiple Indian languages.
-It consists of three primary modules:
+AI4I-Contribute is an open-source Digital Public Good that enables crowdsourcing of voice, text, and translation samples to build high-quality multilingual datasets. It offers ready-to-use user experience flows supported by mock APIs, making it easy for Adopters to connect their backend systems and rapidly develop Android mobile applications.
+It consists of three components:
 
 * **BOLO** – Speech Recording & Validation
 * **SUNO** – Speech Transcription & Validation
