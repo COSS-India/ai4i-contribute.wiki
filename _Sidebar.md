@@ -1,3 +1,3 @@
-# AI4I - Contribute Platform Wiki
+# AI4I - Contribute Wiki
 
 - [[Home]]
