@@ -1,6 +1,6 @@
 
 
-# **AI4I – Contribute Platform – BOLO & SUNO**
+# **AI4I – Contribute Platform**
 
 
 ## **Overview**
